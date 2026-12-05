@@ -25,3 +25,10 @@ a {
   text-decoration: none;
   font-style: italic;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 0.5em;
+    padding-right: 1em;
+  }
+}
