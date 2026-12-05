@@ -1,0 +1,27 @@
+body {
+    padding: 1em;
+    padding-right:10em;
+    font-size: 12pt;
+
+    background-color: blanchedalmond;
+    color: rgb(91, 20, 0);
+}
+
+h1 {
+    color: rgb(133, 20, 0);
+}
+
+h3 {
+    margin-bottom: -30px;
+}
+
+p {
+    text-indent: 40px each-line;
+    line-height: 20px;
+}
+
+a {
+  color: #9d1500; 
+  text-decoration: none;
+  font-style: italic;
+}
